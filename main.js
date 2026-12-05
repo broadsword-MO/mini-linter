@@ -79,5 +79,5 @@ console.log(betterWords.join(' '));
 
 // alert the user how many overused words
 window.alert(
-    `You have used ${overusedWordCount} words that are often overused!`,
+    `You have ${overusedWordCount} words that are often overused!`,
 );
